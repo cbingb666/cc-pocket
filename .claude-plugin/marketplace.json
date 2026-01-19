@@ -1,0 +1,27 @@
+{
+  "name": "cc-pocket-marketplace",
+  "metadata": {
+    "description": "cc-pocket marketplace",
+    "version": "0.1.0"
+  },
+  "owner": {
+    "name": "cbingb666",
+    "email": "cbingb666@gmail.com"
+  },
+  "homepage": "https://github.com/cbingb666/cc-pocket-marketplace",
+  "repository": "https://github.com/cbingb666/cc-pocket-marketplace",
+  "category": "productivity",
+  "plugins": [
+    {
+      "name": "iconify",
+      "source": "./plugins/iconify",
+      "description": "iconify supports",
+      "version": "0.1.0",
+      "license": "MIT",
+      "author": {
+        "name": "cbingb666",
+        "email": "cbingb666@gmail.com"
+      }
+    }
+  ]
+}
